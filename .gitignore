@@ -1,0 +1,9 @@
+node_modules/
+.env
+*.log
+.DS_Store
+dist/
+chat.db
+chat.db-journal
+chat.db-shm
+chat.db-wal
